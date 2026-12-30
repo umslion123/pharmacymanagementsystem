@@ -1,0 +1,5 @@
+# Local development settings.
+logging:
+  level:
+    com.fyp.pharmacy: DEBUG
+    org.flywaydb: INFO

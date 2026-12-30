@@ -1,0 +1,80 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.00 842.00] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1928 >>
+stream
+BT /F2 18.00 Tf 40.00 800.00 Td (Pharmacy Management System) Tj ET
+BT /F2 22.00 Tf 464.54 800.00 Td (INVOICE) Tj ET
+1.00 w 40.00 778.00 m 555.00 778.00 l S
+BT /F2 10.00 Tf 40.00 758.00 Td (Invoice no:) Tj ET
+BT /F1 10.00 Tf 110.00 758.00 Td (INV-20261227-000001) Tj ET
+BT /F2 10.00 Tf 310.00 758.00 Td (Date:) Tj ET
+BT /F1 10.00 Tf 372.00 758.00 Td (27 Dec 2026, 23:29) Tj ET
+BT /F2 10.00 Tf 40.00 743.00 Td (Customer:) Tj ET
+BT /F1 10.00 Tf 110.00 743.00 Td (Walk-in customer) Tj ET
+BT /F2 10.00 Tf 310.00 743.00 Td (Payment:) Tj ET
+BT /F1 10.00 Tf 372.00 743.00 Td (Cash) Tj ET
+BT /F2 10.00 Tf 40.00 728.00 Td (Served by:) Tj ET
+BT /F1 10.00 Tf 110.00 728.00 Td (Active Pharmacist) Tj ET
+0.92 g 40.00 699.00 515.00 18.00 re f 0 g
+BT /F2 9.00 Tf 42.00 704.00 Td (#) Tj ET
+BT /F2 9.00 Tf 62.00 704.00 Td (Medicine) Tj ET
+BT /F2 9.00 Tf 262.00 704.00 Td (Batch) Tj ET
+BT /F2 9.00 Tf 336.00 704.00 Td (Expiry) Tj ET
+BT /F2 9.00 Tf 413.00 704.00 Td (Qty) Tj ET
+BT /F2 9.00 Tf 449.99 704.00 Td (Price \(Rs\)) Tj ET
+BT /F2 9.00 Tf 511.50 704.00 Td (Total \(Rs\)) Tj ET
+BT /F1 9.00 Tf 42.00 684.00 Td (1) Tj ET
+BT /F1 9.00 Tf 62.00 684.00 Td (Panadol 500 mg) Tj ET
+BT /F1 9.00 Tf 262.00 684.00 Td (BATCH-001) Tj ET
+BT /F1 9.00 Tf 336.00 684.00 Td (26 Jan 2027) Tj ET
+BT /F1 9.00 Tf 423.00 684.00 Td (2) Tj ET
+BT /F1 9.00 Tf 469.48 684.00 Td (10.00) Tj ET
+BT /F1 9.00 Tf 530.48 684.00 Td (20.00) Tj ET
+0.25 w 40.00 679.00 m 555.00 679.00 l S
+BT /F1 10.00 Tf 380.00 656.00 Td (Subtotal) Tj ET
+BT /F1 10.00 Tf 527.98 656.00 Td (20.00) Tj ET
+BT /F1 10.00 Tf 380.00 641.00 Td (Discount) Tj ET
+BT /F1 10.00 Tf 527.43 641.00 Td (- 0.00) Tj ET
+0.75 w 380.00 633.00 m 555.00 633.00 l S
+BT /F2 12.00 Tf 380.00 617.00 Td (TOTAL \(Rs\)) Tj ET
+BT /F2 12.00 Tf 522.98 617.00 Td (20.00) Tj ET
+0.50 w 40.00 62.00 m 555.00 62.00 l S
+BT /F1 9.00 Tf 40.00 46.00 Td (Thank you for your purchase.) Tj ET
+BT /F1 9.00 Tf 508.96 46.00 Td (Page 1 of 1) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Title (Invoice INV-20261227-000001) /Producer (Pharmacy Management System) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000462 00000 n 
+0000002442 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+2539
+%%EOF

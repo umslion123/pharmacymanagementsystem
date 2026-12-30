@@ -1,0 +1,24 @@
+# Secrets - never commit these
+.env
+*.env
+!.env.example
+
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/settings.json
+.classpath
+.project
+.settings/
+
+# OS and misc
+.DS_Store
+Thumbs.db
+*.log
+HELP.md
+
+# Installers you downloaded for yourself (large files, not part of the project)
+FYP softwares/

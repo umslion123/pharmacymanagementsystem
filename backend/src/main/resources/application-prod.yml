@@ -1,0 +1,9 @@
+# Deployed settings: quieter logs, no internal details in error responses.
+logging:
+  level:
+    com.fyp.pharmacy: INFO
+
+server:
+  error:
+    include-stacktrace: never
+    include-message: never
